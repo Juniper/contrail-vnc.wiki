@@ -9,10 +9,10 @@ As this information was collected from different people with different areas of 
 Please feel free to add/modify to the below or make a Wiki out of it.
 
 Broadly, the changes needed for this Generic task are in 4 parts:
-1.       Service Code
-2.       Packaging Code
-3.       Containerization Code
-4.       Deployment Code
+1. Service Code
+2. Packaging Code
+3. Containerization Code
+4. Deployment Code
 
 There are also two Important Wikis for building and testing that I have mentioned at the end.
 
